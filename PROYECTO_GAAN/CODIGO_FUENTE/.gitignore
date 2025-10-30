@@ -1,0 +1,12 @@
+# En la raíz de tu proyecto, crea un archivo .gitignore
+# Contenido del .gitignore:
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.env.local
+.env.production
+*.sqlite3
+.DS_Store
+media/
